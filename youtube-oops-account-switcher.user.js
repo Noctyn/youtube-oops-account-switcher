@@ -4,6 +4,7 @@
 // @version      2.0.0
 // @description  当默认 Google 账号在 YouTube 触发 /oops 或无法正常切换账号时，自动读取已登录 Google 账号列表并通过官方 ServiceLogin/SetSID 链路可靠切换账号
 // @author       Noctyn
+// @license      MIT
 // @homepageURL  https://github.com/Noctyn/youtube-oops-account-switcher
 // @supportURL   https://github.com/Noctyn/youtube-oops-account-switcher/issues
 // @updateURL    https://raw.githubusercontent.com/Noctyn/youtube-oops-account-switcher/main/youtube-oops-account-switcher.user.js
